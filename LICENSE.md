@@ -7,6 +7,14 @@ It contains no project canon, no project assets, and no
 code. Its licensing is therefore deliberately simpler
 than the project repos it points to.
 
+**Rights holder: ~C4Chaos.** Centaur Production is the
+production banner of the unit's work — it is not (yet) a
+legal entity, and it is not the rights holder. Copyright in
+this repo's text and the house marks rest with ~C4Chaos; if
+Centaur Production becomes a legal entity, rights move to it
+by a single documented assignment, and this file will be
+updated to say so.
+
 ## This repo's own text
 
 The text in this repository — README, CHARTER,
@@ -29,3 +37,5 @@ credit ~C4Chaos / Fluffy (A Centaur Production).
   the project's own LICENSE governs the project.
 
 *Maintained by ~C4Chaos / Fluffy (A Centaur Production).*
+
+*Rights-holder note added 2026-11-29; terms unchanged.*

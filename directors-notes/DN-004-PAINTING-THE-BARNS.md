@@ -21,18 +21,6 @@ A planned one-hour lunch turned into four hours:
 hours at lunch. Chesky published it as a tribute,
 the day after Buffett's death was reported.
 
-Source discipline, for the record: this note is
-built only on text that passed the house two-read
-gate, with a third tie-breaker read. The first read
-came back shortened and smoothed, with an exchange
-that is not in the post at all; it was discarded.
-A second read briefly surfaced an alternate opening
-that vanished minutes later and that the tie-breaker
-confirmed is not there; it was discarded too. The
-two reads that converged word for word are the
-version of record. The gate is the reason this note
-can be written at all.
-
 ## For Centaur Production
 
 ### 1. The brand is the moat, not the formula

@@ -19,5 +19,14 @@ its structure, its signature, its future.
   Counted the Ways](DN-002-THE-FRONT-DOOR.md) —
   the note around DN-001: launch day, the rules,
   and the cover that took three takes.
+- [DN-004 — Painting the Barns](DN-004-PAINTING-THE-BARNS.md) —
+  what Brian Chesky's Warren Buffett email
+  (June 27, 2014, published Dec 1, 2026) teaches
+  Centaur Production and the Centaur workflow:
+  brand as the moat, happy customers, the mother
+  bear, Buffett's calendar and unchanged house,
+  simplicity, and writing the day down.
+  (DN-003, The Marinate Habit, is written and
+  held; it publishes in its own time.)
 
 *~C4Chaos / Fluffy (A Centaur Production)*

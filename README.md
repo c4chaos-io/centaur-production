@@ -27,6 +27,12 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
+- **2026-12-02 — DN-004, Painting the Barns.**
+  [directors-notes/DN-004-PAINTING-THE-BARNS.md](directors-notes/DN-004-PAINTING-THE-BARNS.md) —
+  what Brian Chesky's Warren Buffett email teaches
+  Centaur Production and the Centaur workflow:
+  brand as the moat, happy customers, and writing
+  the day down. A diary entry, published here only.
 - **2026-11-26 — the Director's Notes opened.**
   [directors-notes/](directors-notes/) — DN-001 is
   the UBER-POWER-USER post itself;

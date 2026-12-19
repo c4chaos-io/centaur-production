@@ -27,6 +27,17 @@ What it is, in the catalog:
   Suno's two-frame lane, directed and stitched by the
   Director in CapCut.
 
+And it went against the grain on purpose. The default
+AI music video right now is slopcore: a long social and
+technological commentary wearing a song as a costume.
+Making one of those is one thing. A consistent live
+performance is another: three characters on one stage,
+in an underground club in Seoul, staying themselves
+for the length of a song while a crowd watches. That
+consistency, on a shoestring budget, on an iPhone, is
+the hard version of the form. We do not do easy at
+Centaur Production.
+
 The full record lives where it belongs, in the
 project repos. This page only points:
 

@@ -6,6 +6,11 @@ enter this folder.
 
 ## Index
 
+- [2026-12-19 — TRK03: Mutate and Start Again](2026-12-19-trk03-mutate-and-start-again.md)
+  — the studio-level entry for the Centaur Club's
+  third track: first guest artist (MYU), first paid
+  production, last release of the pre-Video 2 era.
+  Links out to the full record in the Club repo.
 - [2026-11-26 — Centaur Production launch](2026-11-26-centaur-production-launch.md)
   — the introductory post filed with this repo.
 - [2026-11-26 — Launch post, as posted on X](2026-11-26-launch-post-x.md)

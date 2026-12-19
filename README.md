@@ -27,6 +27,14 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
+- **2026-12-19 — TRK03: Mutate and Start Again.**
+  [posts/2026-12-19-trk03-mutate-and-start-again.md](posts/2026-12-19-trk03-mutate-and-start-again.md) —
+  the Centaur Club's third track and the studio's
+  first guest artist: MYU, live at club vurt., Seoul.
+  First paid production ($29.99, inside the ceiling),
+  and the last release of the pre-Video 2 era. The
+  full record lives in the Centaur Club repo; this
+  page only points.
 - **2026-12-02 — DN-004, Painting the Barns.**
   [directors-notes/DN-004-PAINTING-THE-BARNS.md](directors-notes/DN-004-PAINTING-THE-BARNS.md) —
   what Brian Chesky's Warren Buffett email teaches

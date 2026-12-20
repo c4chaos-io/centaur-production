@@ -27,6 +27,13 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
+- **2026-12-20 — MYU UGC: Still Can't Sleep.**
+  [posts/2026-12-20-myu-ugc-still-cant-sleep.md](posts/2026-12-20-myu-ugc-still-cant-sleep.md) —
+  the morning after the debut: the studio's first
+  UGC piece and first Video 2 era release, $0
+  incremental, shipped on X, Shorts, and Reel in
+  one day. The full record lives in the Centaur
+  Club repo; this page only points.
 - **2026-12-19 — TRK03: Mutate and Start Again.**
   [posts/2026-12-19-trk03-mutate-and-start-again.md](posts/2026-12-19-trk03-mutate-and-start-again.md) —
   the Centaur Club's third track and the studio's

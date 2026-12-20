@@ -6,6 +6,11 @@ enter this folder.
 
 ## Index
 
+- [2026-12-20 — MYU UGC: Still Can't Sleep](2026-12-20-myu-ugc-still-cant-sleep.md)
+  — the studio-level entry for the morning-after
+  UGC: first UGC piece, first Video 2 era release,
+  $0 incremental. Links out to the full record in
+  the Club repo.
 - [2026-12-19 — TRK03: Mutate and Start Again](2026-12-19-trk03-mutate-and-start-again.md)
   — the studio-level entry for the Centaur Club's
   third track: first guest artist (MYU), first paid

@@ -36,6 +36,8 @@ project repos. This page only points:
   https://x.com/c4chaos/status/2134722646126600593
 - On YouTube (the Short):
   https://youtube.com/shorts/hayuprSMSFM
+- On Instagram (the Reel, on the Director's account):
+  https://www.instagram.com/reel/DhLx2uyBxqU/
 - The post page, filed in the Centaur Club repo:
   https://github.com/c4chaos-io/centaur-club/blob/main/posts/2026-12-20-myu-ugc-still-cant-sleep.md
 - Director's Note DN-004, The Morning After:

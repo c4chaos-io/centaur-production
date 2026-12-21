@@ -67,10 +67,35 @@ own repos. The map links; it does not absorb.
   here, and this page links out to them. One big happy
   Centaur family.
 
+## // GALLERY
+
+[Gallery](GALLERY.md) — covers and frames from the
+unit's own productions, newest first. Project
+galleries live in the project repos; this page only
+points.
+
+![THE SNAIL BEAT THE NETWORK. — a glowing snail carrying an envelope out of a glass garden](assets/snail-beat-the-network-v1.jpg)
+
+*The snail, already outside the wall. From
+[THE SNAIL BEAT THE NETWORK.](posts/2026-12-21-the-snail-beat-the-network.md),
+2026-12-21.*
+
 ## // POSTS
 
 Full texts in the [Posts index](posts/README.md).
 
+- [THE SNAIL BEAT THE NETWORK.
+  (posted on X, 2026-12-21)](posts/2026-12-21-the-snail-beat-the-network.md)
+  — production commentary: Muse Network launched,
+  SNAIL was already there, launch video attached.
+- [MYU UGC: Still Can't Sleep
+  (2026-12-20)](posts/2026-12-20-myu-ugc-still-cant-sleep.md)
+  — the studio-level entry for the morning-after
+  UGC; full record in the Centaur Club repo.
+- [TRK03: Mutate and Start Again
+  (2026-12-19)](posts/2026-12-19-trk03-mutate-and-start-again.md)
+  — the studio-level entry for MYU's debut; full
+  record in the Centaur Club repo.
 - [Launch entry, 2026-11-26](posts/2026-11-26-centaur-production-launch.md)
   — the introductory post filed with this repo.
 - [Launch post, as posted on X, 2026-11-26](posts/2026-11-26-launch-post-x.md)
@@ -157,6 +182,7 @@ after this launch.
   2026-11-29, posted on X first, then logged here)
   · [The Shoestring History](posts/2026-11-26-the-shoestring-history.md)
 - Posts: [index](posts/README.md)
+- Gallery: [GALLERY.md](GALLERY.md)
 - Licenses: [LICENSE.md](LICENSE.md) ·
   [IP-AND-TRAINING-NOTICE.md](IP-AND-TRAINING-NOTICE.md)
 

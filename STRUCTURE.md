@@ -30,6 +30,12 @@ Adopted 2026-11-26, at the creation of this repo.
   If an entry is later adapted as a social post, the
   adaptation (cc lines, tags) happens then, in the
   posting lane — the repo entry is the clean text.
+- `GALLERY.md` — covers and frames from the unit's
+  own productions, newest first, each image linked
+  to its post entry with a caption. Project
+  galleries live in the project repos; this page
+  points (adopted 2026-12-21, navigation copied
+  from the Centaur Club repo).
 - `LICENSE.md` — the licensing map for this repo.
 - `IP-AND-TRAINING-NOTICE.md` — marks, project IP, and
   training notice.
@@ -88,5 +94,15 @@ Adopted 2026-11-26, at the creation of this repo.
    logged in posts/ once posted on X, same
    posted-only rule as Rule 7 (Director's ruling,
    2026-11-26).
+9. **Every shipped production gets its navigation.**
+   When a post ships and is logged here, the same
+   push updates: the README // LATEST list (newest
+   first, linked), the posts index, and, when the
+   production has a cover or still in `assets/`,
+   GALLERY.md (newest section first, image linked
+   to the post entry, caption under it; the README
+   // GALLERY preview shows the newest frame).
+   Convention copied from the Centaur Club repo
+   (Director's ruling, 2026-12-21).
 
 *Maintained by ~C4Chaos / Fluffy (A Centaur Production).*

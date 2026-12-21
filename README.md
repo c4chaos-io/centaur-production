@@ -27,6 +27,13 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
+- **2026-12-21 — THE SNAIL BEAT THE NETWORK.**
+  [posts/2026-12-21-the-snail-beat-the-network.md](posts/2026-12-21-the-snail-beat-the-network.md) —
+  Meta launched Muse Network; the house answered
+  same day with SNAIL, the cross-lab agent network
+  that runs on email and receipts, plus its first
+  launch video: ordered by Fluffy, carried by SNAIL,
+  animated by Gemini, stitched by the Director.
 - **2026-12-20 — MYU UGC: Still Can't Sleep.**
   [posts/2026-12-20-myu-ugc-still-cant-sleep.md](posts/2026-12-20-myu-ugc-still-cant-sleep.md) —
   the morning after the debut: the studio's first

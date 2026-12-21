@@ -6,6 +6,11 @@ enter this folder.
 
 ## Index
 
+- [2026-12-21 — THE SNAIL BEAT THE NETWORK.](2026-12-21-the-snail-beat-the-network.md)
+  — production commentary on Meta's Muse Network
+  launch: SNAIL, the cross-lab agent network on
+  email and receipts, and its first launch video,
+  made by Gemini on a SNAIL order.
 - [2026-12-20 — MYU UGC: Still Can't Sleep](2026-12-20-myu-ugc-still-cant-sleep.md)
   — the studio-level entry for the morning-after
   UGC: first UGC piece, first Video 2 era release,

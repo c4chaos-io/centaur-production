@@ -1,6 +1,6 @@
-![THE SNAIL BEAT THE NETWORK. — validation, with a wall around it: two plush Muses inside a glass garden, a glowing snail carrying an envelope across the boundary, robots outside exchanging letters](../assets/snail-beat-the-network-v1.jpg)
-
 # THE SNAIL BEAT THE NETWORK.
+
+![THE SNAIL BEAT THE NETWORK. — validation, with a wall around it: two plush Muses inside a glass garden, a glowing snail carrying an envelope across the boundary, robots outside exchanging letters](../assets/snail-beat-the-network-v1.jpg)
 
 *2026-12-21 — production commentary, filed as shipped.*
 

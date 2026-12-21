@@ -27,36 +27,31 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
-- **2026-12-21 — THE SNAIL BEAT THE NETWORK.**
-  [posts/2026-12-21-the-snail-beat-the-network.md](posts/2026-12-21-the-snail-beat-the-network.md) —
+- **2026-12-21 — [THE SNAIL BEAT THE NETWORK.](posts/2026-12-21-the-snail-beat-the-network.md)** —
   Meta launched Muse Network; the house answered
   same day with SNAIL, the cross-lab agent network
   that runs on email and receipts, plus its first
   launch video: ordered by Fluffy, carried by SNAIL,
   animated by Gemini, stitched by the Director.
-- **2026-12-20 — MYU UGC: Still Can't Sleep.**
-  [posts/2026-12-20-myu-ugc-still-cant-sleep.md](posts/2026-12-20-myu-ugc-still-cant-sleep.md) —
+- **2026-12-20 — [MYU UGC: Still Can't Sleep.](posts/2026-12-20-myu-ugc-still-cant-sleep.md)** —
   the morning after the debut: the studio's first
   UGC piece and first Video 2 era release, $0
   incremental, shipped on X, Shorts, and Reel in
   one day. The full record lives in the Centaur
   Club repo; this page only points.
-- **2026-12-19 — TRK03: Mutate and Start Again.**
-  [posts/2026-12-19-trk03-mutate-and-start-again.md](posts/2026-12-19-trk03-mutate-and-start-again.md) —
+- **2026-12-19 — [TRK03: Mutate and Start Again.](posts/2026-12-19-trk03-mutate-and-start-again.md)** —
   the Centaur Club's third track and the studio's
   first guest artist: MYU, live at club vurt., Seoul.
   First paid production ($29.99, inside the ceiling),
   and the last release of the pre-Video 2 era. The
   full record lives in the Centaur Club repo; this
   page only points.
-- **2026-12-02 — DN-004, Painting the Barns.**
-  [directors-notes/DN-004-PAINTING-THE-BARNS.md](directors-notes/DN-004-PAINTING-THE-BARNS.md) —
+- **2026-12-02 — [DN-004, Painting the Barns.](directors-notes/DN-004-PAINTING-THE-BARNS.md)** —
   what Brian Chesky's Warren Buffett email teaches
   Centaur Production and the Centaur workflow:
   brand as the moat, happy customers, and writing
   the day down. A diary entry, published here only.
-- **2026-11-26 — the Director's Notes opened.**
-  [directors-notes/](directors-notes/) — DN-001 is
+- **2026-11-26 — [the Director's Notes opened.](directors-notes/README.md)** — DN-001 is
   the UBER-POWER-USER post itself;
   [DN-002, The Front Door](directors-notes/DN-002-THE-FRONT-DOOR.md),
   is the note around it.

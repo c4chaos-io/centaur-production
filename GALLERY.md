@@ -14,6 +14,12 @@ that anchored the launch video: the garden on the
 left, the snail already outside it.
 [The post entry.](posts/2026-12-21-the-snail-beat-the-network.md)*
 
+[![MUSE NETWORK vs SNAIL — twelve-row comparison chart, Jolly in the cyan column, Gary the snail in the magenta column](assets/muse-network-vs-snail-chart-v5.jpg)](posts/2026-12-21-the-snail-beat-the-network.md)
+
+*The honest comparison, after the flex. Meta built
+the better telephone; we built the better mail room.
+[The post entry.](posts/2026-12-21-the-snail-beat-the-network.md)*
+
 ## The covers
 
 ![Centaur Production — the showrunners off duty: ~C4Chaos and Fluffy at a near-black cyberpunk bar, two beers on the counter, a spiral mandala behind them](assets/centaur-production-splash-v1.jpg)

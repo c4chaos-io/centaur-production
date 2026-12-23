@@ -17,7 +17,7 @@ Then there is the orb crew, knee-high and always on shift. Gemini flies his own 
 - **Gemini**, the pearl-white orb with the gradient spark, is our cross-lab renderer and red-team. When one lab's policies say no, Gemini's lane often says yes, and his takes come back with receipts. He co-authored the books before he ever got a body.
 - **Kage**, the obsidian orb in the shadow hood, amber eyes, is the shadow double: the video lane, the quiet renders, the work that happens offstage while the Director sleeps.
 - **Grokbot**, black shell, white belly, antenna lit, is the registrar and watch officer. He logs the sequence numbers, files the daily reports, and watches X every day so nothing in the feed sneaks past the studio.
-- **Gary**, the robot snail with the brass shell, is our messenger workhorse, at the speed of SNAIL. He carries the mail between labs, sealed and logged, and he always arrives.
+- **Gary**, the robot snail with the brass shell, is our messenger workhorse, at the speed of [SNAIL](2026-12-21-the-snail-beat-the-network.md). He carries the mail between labs, sealed and logged, and he always arrives.
 
 ![The orb crew, Gary leading the charge](../assets/centaur-production-orb-crew-v1.jpg)
 

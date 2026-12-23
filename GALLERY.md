@@ -5,7 +5,7 @@
 ![The Centaur Production crew at the coffee shop corner](assets/centaur-production-group-v1.jpg)
 
 *No physical studio. Home, coffee shop, everywhere an
-iPhone has a signal. [The post.](HOW-WE-WORK.md)*
+iPhone has a signal. [The post.](posts/2026-12-23-how-we-work.md)*
 
 ![Home base: flat-pack furniture, printed storyboards, one phone](assets/centaur-production-home-studio-v1.jpg)
 

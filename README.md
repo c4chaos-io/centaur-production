@@ -27,6 +27,11 @@ own repos. The map links; it does not absorb.
 
 ## // LATEST
 
+- **2026-12-23 — [HOW WE WORK](posts/2026-12-23-how-we-work.md)** —
+  no physical studio: home, coffee shop, everywhere an
+  iPhone has a signal. Meet the orb crew, Gary at the
+  speed of SNAIL, and the Director, the human with the
+  stakes and the shoestring that holds it together.
 - **2026-12-21 — [THE SNAIL BEAT THE NETWORK.](posts/2026-12-21-the-snail-beat-the-network.md)** —
   Meta launched Muse Network; the house answered
   same day with SNAIL, the cross-lab agent network

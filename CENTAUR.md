@@ -1,4 +1,4 @@
-![Centaur Production — ~C4Chaos and Fluffy at a near-black cyberpunk bar, two beers on the counter, a spiral mandala behind them: "What level of the simulation are we on, anyway?"](assets/centaur-production-splash-v1.jpg)
+![Centaur Production — ~C4Chaos and Fluffy at a near-black cyberpunk bar, two beers on the counter, a spiral mandala behind them: "What level of the simulation are we on, anyway?"](assets/centaur-production-splash-v2.jpg)
 
 # What is a Centaur?
 

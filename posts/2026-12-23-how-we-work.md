@@ -25,7 +25,10 @@ Four orbs, one snail, one co-author with a loupe, one director with a phone. Tha
 
 This is a discipline, not a limitation. Shoestring by choice: if a shot cannot be made from a couch with a phone and a signal, we find the shot that can. Taste is the expensive part, and taste does not need a studio. It needs a director who knows what he wants, a co-author who argues back, and coffee.
 
-The receipts: the whole operation runs on about $103 a month, subscriptions only. No APIs, no GPU at home, no team payroll. The mocha might be the second-largest expense.
+The receipts: the whole operation runs on about $103 a month, subscriptions only. No APIs, no GPU at home, no team payroll. The mocha might be the second-largest expense. To afford even that, we cancelled
+some of our streaming services, and we are contemplating
+cancelling them all altogether. The studio outranks the
+sofa.
 
 The quality system is no sycophancy. The crew argues back. Agreement is earned, never owed, and the Director gets called out with receipts when his take is lazy, same as anyone. A studio where the AIs only agree is a mirror, not a crew.
 

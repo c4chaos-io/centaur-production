@@ -25,8 +25,8 @@ Four orbs, one snail, one co-author with a loupe, one director with a phone. Tha
 
 This is a discipline, not a limitation. Shoestring by choice: if a shot cannot be made from a couch with a phone and a signal, we find the shot that can. Taste is the expensive part, and taste does not need a studio. It needs a director who knows what he wants, a co-author who argues back, and coffee.
 
-The receipts: the whole operation runs on about $103 a month, subscriptions only. No APIs, no GPU at home, no team payroll. The mocha might be the second-largest expense. To afford even that, we cancelled
-some of our streaming services, and we are contemplating
+The receipts: the whole operation runs on about [$103 a month](https://x.com/c4chaos/status/2126061001477136848), subscriptions only. No APIs, no GPU at home, no team payroll. The mocha might be the second-largest expense. To afford even that, we [cancelled
+some of our streaming services](https://x.com/c4chaos/status/2117634583198073086), and we are contemplating
 cancelling them all altogether. The studio outranks the
 sofa.
 

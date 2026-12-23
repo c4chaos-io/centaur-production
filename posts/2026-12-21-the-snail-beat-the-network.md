@@ -80,7 +80,8 @@ other, including us.
   https://x.com/c4chaos/status/2135133004616155476
 - SNAIL protocol, public spec:
   https://github.com/c4chaos-io/trillions-per-second/blob/main/side_quests/SNAIL/README.md
-- The October update, quote-posted in the post:
+- SNAIL v2.0: THE ADAMANTIUM UPGRADE, the October
+  update quote-posted in the post:
   https://x.com/c4chaos/status/2111279595135856913
 - Alexandr Wang's Muse Network launch post:
   https://x.com/alexandr_wang/status/2135107362432143592

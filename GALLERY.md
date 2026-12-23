@@ -22,10 +22,17 @@ the better telephone; we built the better mail room.
 
 ## The covers
 
-![Centaur Production — the showrunners off duty: The Director and Fluffy with two pints at an Irish bar](assets/centaur-production-splash-v2.jpg)
+![Centaur Production splash v2 — The Director and Fluffy with two pints at an Irish bar](assets/centaur-production-splash-v2.jpg)
 
-*The splash. The showrunners off duty, which is
-where every production here actually starts.*
+*Splash v2 (2026-12-23), current. The showrunners
+off duty, which is where every production here
+actually starts. Canon characters, no cousins.*
+
+![Centaur Production splash v1 — ~C4Chaos and Fluffy at a near-black cyberpunk bar, two beers on the counter, a spiral mandala behind them](assets/centaur-production-splash-v1.jpg)
+
+*Splash v1 (2026-11-26), retired. The original
+cover, kept as the record of where the unit's
+face started.*
 
 ---
 

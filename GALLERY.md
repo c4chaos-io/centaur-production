@@ -1,5 +1,20 @@
 # // GALLERY
 
+## HOW WE WORK (2026-12-23)
+
+![The Centaur Production crew at the coffee shop corner](assets/centaur-production-group-v1.jpg)
+
+*No physical studio. Home, coffee shop, everywhere an
+iPhone has a signal. [The post.](HOW-WE-WORK.md)*
+
+![Home base: flat-pack furniture, printed storyboards, one phone](assets/centaur-production-home-studio-v1.jpg)
+
+*Home base, flat-pack division.*
+
+![The orb crew, Gary leading the charge](assets/centaur-production-orb-crew-v1.jpg)
+
+*The orb crew at the speed of SNAIL.*
+
 Covers and frames from the unit's own productions,
 newest first. Project galleries live in the project
 repos; this page keeps the studio-level record, the

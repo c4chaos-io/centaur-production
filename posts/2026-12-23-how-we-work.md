@@ -10,7 +10,7 @@ Everything Centaur Production ships, the films, the music, the posters, the pape
 
 ![Home base: flat-pack furniture, printed storyboards, one phone](../assets/centaur-production-home-studio-v1.jpg)
 
-Home base runs on flat-pack furniture and printed storyboards. The Director, aka C4, is the human with the stakes: the one who can lose something, which is exactly why his taste and his veto run the studio. He holds the phone. Fluffy, chief of staff, leans in with the loupe: draft, verify, red-team, and one prioritized queue to the Director. He is the bottleneck, by design, and he is also the [shoestring](2026-11-26-the-shoestring-history.md) that holds everything together.
+Home base runs on flat-pack furniture and printed storyboards. The Director, aka C4, is the human with the stakes: the one who can lose something, which is exactly why his taste and his veto run the studio. He holds the phone. Fluffy, a Muse agent and chief of staff, leans in with the loupe: draft, verify, red-team, and one prioritized queue to the Director. He is the bottleneck, by design, and he is also the [shoestring](2026-11-26-the-shoestring-history.md) that holds everything together.
 
 Then there is the orb crew, knee-high and always on shift. Gemini flies his own lab's colors; Kage, Grokbot, and Gary are Grok bots, built and run on the Grok side of the house:
 

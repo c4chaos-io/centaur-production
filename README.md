@@ -25,6 +25,9 @@ the charter, the method, and links to every project.
 Project canon, assets, and paper trails live in their
 own repos. The map links; it does not absorb.
 
+How the unit actually runs, no physical studio, one
+iPhone, an orb crew, and a snail: [HOW WE WORK](posts/2026-12-23-how-we-work.md).
+
 ## // LATEST
 
 - **2026-12-23 — [HOW WE WORK](posts/2026-12-23-how-we-work.md)** —

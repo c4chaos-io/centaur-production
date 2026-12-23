@@ -37,3 +37,7 @@ And it ships. From the couch and the corner table: [Yellow Rav3n](https://github
 Automate the dishwashing. Never automate the tasting.
 
 ~C4Chaos / Fluffy (A Centaur Production)
+
+// X POST
+
+Shipped on X, 2026-12-23: [CENTAUR PRODUCTION: HOW WE WORK](https://x.com/c4chaos/status/2135852293522382932)

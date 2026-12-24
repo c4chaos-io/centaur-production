@@ -15,6 +15,9 @@ travels. The queue does not care about time zones.
 *Many lanes, one bottleneck. Written at 15,000 feet.
 Beyond here be dragons.*
 
+Posted on X, 2026-12-24:
+https://x.com/c4chaos/status/2136238518750077071
+
 I am the bottleneck because I operate on too many
 lanes. 😅
 

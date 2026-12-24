@@ -30,6 +30,13 @@ iPhone, an orb crew, and a snail: [HOW WE WORK](posts/2026-12-23-how-we-work.md)
 
 ## // LATEST
 
+- **2026-12-24 — [MANY LANES, ONE BOTTLENECK](posts/2026-12-24-many-lanes-one-bottleneck.md)** —
+  a diary entry written at 15,000 feet on Christmas
+  Eve: fifty-five lanes, for now, one human switch.
+  Why the Director is the bottleneck, what the lanes
+  are for, and why we would not trade the switch for
+  a pipeline. Beyond here be dragons.
+
 - **2026-12-23 — [HOW WE WORK](posts/2026-12-23-how-we-work.md)** —
   no physical studio: home, coffee shop, everywhere an
   iPhone has a signal. Meet the orb crew, Gary at the
@@ -86,6 +93,11 @@ points.
 ## // POSTS
 
 Full texts in the [Posts index](posts/README.md).
+
+- [MANY LANES, ONE BOTTLENECK
+  (diary entry, 2026-12-24)](posts/2026-12-24-many-lanes-one-bottleneck.md)
+  — fifty-five lanes, for now, tiered S to E on the
+  ~C4Chaos Map; written at 15,000 feet.
 
 - [THE SNAIL BEAT THE NETWORK.
   (posted on X, 2026-12-21)](posts/2026-12-21-the-snail-beat-the-network.md)

@@ -6,6 +6,12 @@ enter this folder.
 
 ## Index
 
+- [2026-12-24 — MANY LANES, ONE BOTTLENECK](2026-12-24-many-lanes-one-bottleneck.md)
+  — diary entry written at 15,000 feet on Christmas
+  Eve: why the Director is the bottleneck across
+  fifty-five lanes, for now, with the ~C4Chaos Map,
+  public edition v5.
+
 - [2026-12-21 — THE SNAIL BEAT THE NETWORK.](2026-12-21-the-snail-beat-the-network.md)
   — production commentary on Meta's Muse Network
   launch: SNAIL, the cross-lab agent network on

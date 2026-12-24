@@ -1,5 +1,19 @@
 # // GALLERY
 
+## MANY LANES, ONE BOTTLENECK (2026-12-24)
+
+[![Many Lanes, One Bottleneck cover: the Director and Fluffy, dozens of luminous lanes converging into one phone and one doorway, dragons at the edges of the charted world](assets/many-lanes-one-bottleneck-cover-v2.jpg)](posts/2026-12-24-many-lanes-one-bottleneck.md)
+
+*The diary entry written at 15,000 feet on Christmas
+Eve. Fifty-five lanes, for now, one human switch.
+[The post entry.](posts/2026-12-24-many-lanes-one-bottleneck.md)*
+
+[![Many Lanes, One Bottleneck: The ~C4Chaos Map, public edition v5, projects and interests tiered S to E, data as of December 24, 2026](assets/c4chaos-tier-map-PUBLIC-v5-2026-12-24.jpg)](posts/2026-12-24-many-lanes-one-bottleneck.md)
+
+*The map itself, public edition v5. Every lane on it
+ends at the same human eyeball.
+[The post entry.](posts/2026-12-24-many-lanes-one-bottleneck.md)*
+
 ## HOW WE WORK (2026-12-23)
 
 ![The Centaur Production crew at the coffee shop corner](assets/centaur-production-group-v1.jpg)

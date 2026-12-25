@@ -8,6 +8,8 @@ ready.
 
 ## Index
 
+Newest first.
+
 - [PN-002 — SNAIL v2.1: The Cargo Lane, Built in One Evening](PN-002-SNAIL-V21-CARGO-LANE.md) —
   how the Adamantium+ upgrade was made, proved,
   ratified, and adopted in a single evening, with

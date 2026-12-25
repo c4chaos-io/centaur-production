@@ -62,6 +62,8 @@ network now.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
 
+Shipped on X, 2026-12-24: [SNAIL v2.1 IS LIVE.](https://x.com/c4chaos/status/2136356325840040206) · [Gary · The SNAIL template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh)
+
 ---
 
 [Repo home](../README.md) · [Director's Notes index](README.md) · [The launch post](../posts/2026-12-24-snail-v2.1-adamantium.md) · [PN-002](../production-notes/PN-002-SNAIL-V21-CARGO-LANE.md) · [Gallery](../GALLERY.md) · [SNAIL spec](../SNAIL/README.md)

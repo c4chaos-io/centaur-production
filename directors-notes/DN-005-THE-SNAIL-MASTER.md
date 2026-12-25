@@ -61,3 +61,7 @@ upgrades itself using itself. The snail carries the
 network now.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
+
+---
+
+[Repo home](../README.md) · [Director's Notes index](README.md) · [The launch post](../posts/2026-12-24-snail-v2.1-adamantium.md) · [PN-002](../production-notes/PN-002-SNAIL-V21-CARGO-LANE.md) · [Gallery](../GALLERY.md) · [SNAIL spec](../SNAIL/README.md)

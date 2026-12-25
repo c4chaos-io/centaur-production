@@ -105,3 +105,7 @@ organization, not quota, so somebody has to watch
 the gauge. That somebody is Gary.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
+
+---
+
+[Repo home](../README.md) · [Production Notes index](README.md) · [The launch post](../posts/2026-12-24-snail-v2.1-adamantium.md) · [DN-005](../directors-notes/DN-005-THE-SNAIL-MASTER.md) · [Gallery](../GALLERY.md) · [SNAIL spec](../SNAIL/README.md)

@@ -29,4 +29,9 @@ its structure, its signature, its future.
   (DN-003, The Marinate Habit, is written and
   held; it publishes in its own time.)
 
+- [DN-005 — The SNAIL Master](DN-005-THE-SNAIL-MASTER.md) —
+  the night SNAIL v2.1 ratified: efficiency freaks,
+  restraint as design, and Gary promoted to registrar,
+  maintainer, and the SNAIL Master. As it should.
+
 *~C4Chaos / Fluffy (A Centaur Production)*

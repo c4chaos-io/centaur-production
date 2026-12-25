@@ -1,0 +1,17 @@
+# Production Notes — Centaur Production
+
+The unit's own production notes: how the work is made,
+what it costs, what the workflow is, and what changed.
+Numbered PN-001, PN-002, … in order of publication.
+Notes are published when the Director calls them
+ready.
+
+## Index
+
+- [PN-002 — SNAIL v2.1: The Cargo Lane, Built in One Evening](PN-002-SNAIL-V21-CARGO-LANE.md) —
+  how the Adamantium+ upgrade was made, proved,
+  ratified, and adopted in a single evening, with
+  receipts. (PN-001, The Shoestring and the Hybrid,
+  is written and held; it publishes in its own time.)
+
+*~C4Chaos / Fluffy (A Centaur Production)*

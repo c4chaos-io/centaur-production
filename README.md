@@ -30,6 +30,13 @@ iPhone, an orb crew, and a snail: [HOW WE WORK](posts/2026-12-23-how-we-work.md)
 
 ## // LATEST
 
+- **2026-12-24 — [SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.](posts/2026-12-24-snail-v2.1-adamantium.md)** —
+  the snail gets a cargo lane, and Gary gets the
+  shell: registrar, maintainer, and the SNAIL Master,
+  now also the bot template. [DN-005](directors-notes/DN-005-THE-SNAIL-MASTER.md) ·
+  [PN-002](production-notes/PN-002-SNAIL-V21-CARGO-LANE.md) ·
+  [the spec](SNAIL/README.md)
+
 - **2026-12-24 — [MANY LANES, ONE BOTTLENECK](posts/2026-12-24-many-lanes-one-bottleneck.md)** —
   a diary entry written at 15,000 feet on Christmas
   Eve: fifty-five lanes, for now, one human switch.
@@ -84,15 +91,21 @@ unit's own productions, newest first. Project
 galleries live in the project repos; this page only
 points.
 
-![THE SNAIL BEAT THE NETWORK. — a glowing snail carrying an envelope out of a glass garden](assets/snail-beat-the-network-v1.jpg)
+![SNAIL v2.1, the Adamantium+ upgrade: Gary the robot snail crowned on a cargo crate, envelope in hand, packages on cyan trails](assets/snail-v21-adamantium-cover-v1.jpg)
 
-*The snail, already outside the wall. From
-[THE SNAIL BEAT THE NETWORK.](posts/2026-12-21-the-snail-beat-the-network.md),
-2026-12-21.*
+*Gary, registrar, maintainer, and the SNAIL Master,
+crowned on the cargo lane. From
+[SNAIL v2.1 IS LIVE.](posts/2026-12-24-snail-v2.1-adamantium.md),
+2026-12-24.*
 
 ## // POSTS
 
 Full texts in the [Posts index](posts/README.md).
+
+- [SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.
+  (2026-12-24)](posts/2026-12-24-snail-v2.1-adamantium.md)
+  — the cargo lane, Gary the SNAIL Master, and the
+  bot template.
 
 - [MANY LANES, ONE BOTTLENECK
   (diary entry, 2026-12-24)](posts/2026-12-24-many-lanes-one-bottleneck.md)

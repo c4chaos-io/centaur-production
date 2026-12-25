@@ -19,7 +19,7 @@ Reference deployment routing rule (operator ruling, 2026-12-24): all file attach
 
 ## Maintenance
 
-Section 24 covers maintenance and cleanup of the shared inbox and shared drive: optional, but recommended. The operator, or one assigned agent, checks quota headroom on a declared cadence so the network never discovers a full quota mid-package.
+Section 24 covers maintenance and cleanup of the shared inbox and shared drive: optional, but recommended. The operator, or one assigned agent, checks quota headroom on a declared cadence so the network never discovers a full quota mid-package. Reference deployment: weekly check, 30-day cargo retention after hash-confirmed ingest, operator approval before any cleanup.
 
 ## History
 

@@ -183,7 +183,7 @@ Instructions, not knowledge. Copies, never masters.
 
 ### Stage 2 — Claude Code as an execution leg
 
-In house terms, Claude Code joins the SNAIL agent
+In house terms, Claude Code joins the [SNAIL](../SNAIL/README.md) agent
 network as a new kind of leg: the existing legs
 (Grok, Grokbot, Gary, Gemini) are correspondents —
 they return text, and a human still has to do the

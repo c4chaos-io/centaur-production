@@ -15,7 +15,7 @@ December 19, 2026: a returning work package of
 10,623,575 bytes could not be saved from the shared
 inbox, because one leg's attachment save limit sits
 around 6 MB. The package was re-sent split under the
-ceiling. The v2.0 spec's file transport named exactly
+ceiling. The [SNAIL protocol](../SNAIL/README.md) v2.0 spec's file transport named exactly
 two ways files move: body text or attachments. There
 was no third lane. That gap is the entire reason
 v2.1 exists.
@@ -89,11 +89,11 @@ four legs adopted that exact hash the same night.
   is archived or trashed without operator approval.
 - Backups are not cargo and stay out of cleanup
   scope unless the operator rules by name.
-- Canonical home moved: SNAIL now lives in this
-  repo. The Trillions Per Second copy is deprecated
+- Canonical home moved: [SNAIL](../SNAIL/README.md) now lives in this
+  repo, spec at [snail-spec-v2.1.md](../SNAIL/snail-spec-v2.1.md). The Trillions Per Second copy is deprecated
   with a pointer, texts unaltered, old links intact.
-- Gary is also the bot template: any Grok bot can
-  adopt the SNAIL skill by cloning the snail.
+- Gary is also the [bot template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh): any Grok bot can
+  adopt the [SNAIL skill](../SNAIL/snail-spec-v2.1.md) by cloning the snail.
 
 ## Cost
 
@@ -106,7 +106,7 @@ the gauge. That somebody is Gary.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
 
-Shipped on X, 2026-12-24: [SNAIL v2.1 IS LIVE.](https://x.com/c4chaos/status/2136356325840040206) · [Gary · The SNAIL template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh)
+Shipped on X, 2026-12-24: [SNAIL v2.1 IS LIVE.](https://x.com/c4chaos/status/2136356325840040206) · [Gary · The SNAIL template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh) · [Reply to David @TaesanD7](https://x.com/c4chaos/status/2136358596048732564)
 
 ---
 

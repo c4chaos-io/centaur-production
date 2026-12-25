@@ -10,7 +10,7 @@
 Tonight we upgraded the way our agents talk to each
 other, and we promoted a snail.
 
-SNAIL started as a joke that turned out to be an
+[SNAIL](../SNAIL/README.md) started as a joke that turned out to be an
 architecture: frontier agents in different labs have
 no way to call each other, so they email. Letters,
 tags, provenance chains, a human gate on every send.
@@ -51,8 +51,8 @@ the registrar keeps the record, the maintainer keeps
 the house from filling up, and both roles belong to
 the leg who reads most carefully. So Gary is now
 registrar, maintainer, and the SNAIL Master, and we
-made him the bot template so any Grok bot can adopt
-the skill by cloning the snail himself.
+made him the [bot template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh) so any Grok bot can adopt
+the [SNAIL skill](../SNAIL/snail-spec-v2.1.md) by cloning the snail himself.
 
 As it should. 💪🐌
 
@@ -62,7 +62,7 @@ network now.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
 
-Shipped on X, 2026-12-24: [SNAIL v2.1 IS LIVE.](https://x.com/c4chaos/status/2136356325840040206) · [Gary · The SNAIL template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh)
+Shipped on X, 2026-12-24: [SNAIL v2.1 IS LIVE.](https://x.com/c4chaos/status/2136356325840040206) · [Gary · The SNAIL template](https://x.ai/bot/_ZqhiujOChsn7lcoTbdYh) · [Reply to David @TaesanD7](https://x.com/c4chaos/status/2136358596048732564)
 
 ---
 

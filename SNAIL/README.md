@@ -15,6 +15,8 @@ What v2.1 adds: **Section 23, the optional cargo extension.** Email stays the co
 
 The extension is optional by design. Email-only SNAIL is complete and conformant without it. Adopters who want to implement SNAIL beyond email can add the cargo lane; everyone else can ignore Section 23 entirely.
 
+Reference deployment routing rule (operator ruling, 2026-12-24): all file attachments go in the shared Drive folder by default. A file is attached to the email only when specifically instructed. Other networks declare their own routing rule under Section 23.11.
+
 ## History
 
 - v1.1 ratified 2026-10-14: tag format, provenance CHAIN and SOURCES, canary procedure, capability profiles.

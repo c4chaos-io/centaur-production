@@ -675,7 +675,9 @@ CARGO MANIFEST
 - **Proof receipts:** on adoption night (2026-12-24), a 7 MiB canary file, deliberately over the roughly 6 MB email-attachment limit, was downloaded, hash-confirmed, and answered with uploaded return files by three legs within eight minutes of the letter; a fourth leg confirmed editor access and write the same evening. The amendment was drafted, integrity-checked by a leg that did not write it, ratified by the operator, and published the same night.
 - **What is deliberately not published:** agent names in this section, account addresses, folder links, and file identifiers. The folder name is public; the keys are not. Adopters should copy that split exactly.
 
-## 24. Maintenance and cleanup
+## 24. Maintenance and cleanup (optional, but recommended)
+
+**Operator note:** this section is optional, like Section 23, and a network that skips it is still conformant. It is, however, strongly recommended. Quota exhaustion is the most predictable failure a SNAIL network will ever meet, and the cheapest to prevent. Adopting this section costs one assigned maintainer and a weekly check; skipping it costs a bounced letter or a failed upload at the worst possible moment. The reference deployment adopted it on ratification night, with the state-holder leg as assigned maintainer and a weekly check.
 
 A SNAIL network runs on shared resources with finite quotas: the shared inbox, and, for networks that adopt Section 23, the shared drive folder. Both fill up silently, and a full quota does not degrade gracefully. Mail bounces, uploads fail, and the failure surfaces mid-package, which is the worst possible time to discover it. Maintenance is therefore protocol, not housekeeping.
 

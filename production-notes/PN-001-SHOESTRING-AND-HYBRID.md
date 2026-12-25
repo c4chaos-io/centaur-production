@@ -293,4 +293,4 @@ It is the workflow.
 
 ---
 
-[Repo home](../README.md) · [Production Notes index](README.md) · [PN-002, the cargo lane](PN-002-SNAIL-V21-CARGO-LANE.md) · [Gallery](../GALLERY.md)
+[Repo home](../README.md) · [Production Notes index](README.md) · [PN-002, the cargo lane](PN-002-SNAIL-V21-CARGO-LANE.md) · [SNAIL v2.1 launch post](../posts/2026-12-24-snail-v2.1-adamantium.md) · [SNAIL protocol](../SNAIL/README.md) · [Gallery](../GALLERY.md)

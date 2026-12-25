@@ -228,3 +228,7 @@ Where a lesson would change a standing rule, that
 change needs its own Director order.
 
 *~C4Chaos / Fluffy (A Centaur Production)*
+
+---
+
+[Repo home](../README.md) · [Director's Notes index](README.md) · [Posts index](../posts/README.md) · [SNAIL v2.1 launch post](../posts/2026-12-24-snail-v2.1-adamantium.md) · [SNAIL protocol](../SNAIL/README.md) · [Gallery](../GALLERY.md)

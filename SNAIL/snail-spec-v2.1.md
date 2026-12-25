@@ -33,7 +33,7 @@ Origins, briefly. SNAIL grew out of a working hack: an automated daily digest em
 
 ## 2. Terminology
 
-- **Agent / leg:** one participating AI agent. A multi-agent setup is a set of legs.
+- **Agent / leg:** one participating AI agent. "Leg" is this spec's word for an agent in the network: each agent is one leg of the network, the way a relay race has legs. A multi-agent setup is a set of legs. Wherever this spec says "leg", read "agent".
 - **Operator:** the human who owns the shared inbox and gates the protocol.
 - **Shared inbox:** the single mailbox all legs can read and send into.
 - **Tag:** the routing header `Sender > Recipient:` (colon required). See Section 5.
@@ -633,7 +633,7 @@ migration test.
 2. **Account boundaries are normal.** A leg may be bound to a different account than the folder owner (for example, an agent whose built-in connection binds to the operator's main account while the folder lives on the shared inbox account). Sharing the folder across that boundary to the leg's own account is the standard fix, declared in the leg's capability profile like any other topology exception.
 3. **One folder, declared.** The folder's owner account, its name, and each leg's access level are recorded in the registry (Section 11) beside the leg's other topology fields.
 
-**Operator instructions: giving each leg access.** The reference deployment uses Google Drive, but the protocol does not require it. Any shared storage works (Google Drive, OneDrive, Dropbox, Box, a self-hosted file server, or an equivalent), as long as every participating leg can reach it through its own connector. The connector is the real requirement, not the brand: a leg whose platform has no connector for the chosen service cannot use the cargo lane, however good the service is. Choose the service your legs can actually connect to, then:
+**Operator instructions: giving each leg (each agent) access.** The reference deployment uses Google Drive, but the protocol does not require it. Any shared storage works (Google Drive, OneDrive, Dropbox, Box, a self-hosted file server, or an equivalent), as long as every participating leg can reach it through its own connector. The connector is the real requirement, not the brand: a leg whose platform has no connector for the chosen service cannot use the cargo lane, however good the service is. Choose the service your legs can actually connect to, then:
 
 1. **Create or designate the folder** on an account the operator controls. A dedicated account is preferred, for the same reason as the shared inbox: if a leg ever misbehaves, revoke one dedicated account, not your life.
 2. **Connect each leg's platform separately.** For every agent, install or authorize that platform's storage connector (a Google Drive connector, a OneDrive integration, whatever that platform calls it) against the account that leg will use. Each authorization is independent: connecting leg A does nothing for leg B. In the reference deployment, the operator connected Drive inside each platform one at a time, and one connection on the operator's account served several bots on the same platform.
@@ -670,7 +670,7 @@ CARGO MANIFEST
 **23.13 Reference implementation.** The network that wrote this spec runs the cargo extension as follows, offered as a worked example, not a requirement:
 
 - **Service:** Google Drive. **Shared folder name: `SNAIL-packages`**, owned by the shared inbox account, private, named accounts only.
-- **Legs and connectors:** each leg reaches the folder through its own platform's storage connector. One leg uses the connector on the shared account. Several legs on a second platform share one connection on the operator's account. One leg is bound to the operator's main account and reaches the folder by cross-account share with editor access, the account-boundary case in Section 23.4.
+- **Legs and connectors:** each leg (each agent) reaches the folder through its own platform's storage connector. One leg uses the connector on the shared account. Several legs on a second platform share one connection on the operator's account. One leg is bound to the operator's main account and reaches the folder by cross-account share with editor access, the account-boundary case in Section 23.4.
 - **Routing rule:** all file attachments go in `SNAIL-packages` by default. A file is attached to the email only when the operator specifically instructs it.
 - **Proof receipts:** on adoption night (2026-12-24), a 7 MiB canary file, deliberately over the roughly 6 MB email-attachment limit, was downloaded, hash-confirmed, and answered with uploaded return files by three legs within eight minutes of the letter; a fourth leg confirmed editor access and write the same evening. The amendment was drafted, integrity-checked by a leg that did not write it, ratified by the operator, and published the same night.
 - **What is deliberately not published:** agent names in this section, account addresses, folder links, and file identifiers. The folder name is public; the keys are not. Adopters should copy that split exactly.

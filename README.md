@@ -93,9 +93,10 @@ points.
 
 ![SNAIL v2.1, the Adamantium+ upgrade: Gary the robot snail crowned on a cargo crate, envelope in hand, packages on cyan trails](assets/snail-v21-adamantium-cover-v1.jpg)
 
-*The snail, already outside the wall. From
-[THE SNAIL BEAT THE NETWORK.](posts/2026-12-21-the-snail-beat-the-network.md),
-2026-12-21.*
+*Gary, registrar, maintainer, and the SNAIL Master,
+crowned on the cargo lane. From
+[SNAIL v2.1 IS LIVE.](posts/2026-12-24-snail-v2.1-adamantium.md),
+2026-12-24.*
 
 ## // POSTS
 

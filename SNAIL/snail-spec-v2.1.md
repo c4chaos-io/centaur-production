@@ -672,6 +672,7 @@ CARGO MANIFEST
 - **Service:** Google Drive. **Shared folder name: `SNAIL-packages`**, owned by the shared inbox account, private, named accounts only.
 - **Legs and connectors:** each leg (each agent) reaches the folder through its own platform's storage connector. One leg uses the connector on the shared account. Several legs on a second platform share one connection on the operator's account. One leg is bound to the operator's main account and reaches the folder by cross-account share with editor access, the account-boundary case in Section 23.4.
 - **Routing rule:** all file attachments go in `SNAIL-packages` by default. A file is attached to the email only when the operator specifically instructs it.
+- **Archive lane:** `SNAIL-packages` contains an `archive` subfolder. Cargo stays in the main folder for 30 days after hash-confirmed ingest (test and canary files 7 days; operator keep-flagged files exempt), then moves to `SNAIL-packages/archive` on operator approval. Archived cargo that nobody restores within 45 days is trashed, again on operator approval; restoring a file moves it back to the main folder and resets its retention clock. The archive folder saves no space on a pooled quota; it keeps the main folder showing live cargo only and gives retiring cargo a named waiting room with a known exit date.
 - **Proof receipts:** on adoption night (2026-12-24), a 7 MiB canary file, deliberately over the roughly 6 MB email-attachment limit, was downloaded, hash-confirmed, and answered with uploaded return files by three legs within eight minutes of the letter; a fourth leg confirmed editor access and write the same evening. The amendment was drafted, integrity-checked by a leg that did not write it, ratified by the operator, and published the same night.
 - **What is deliberately not published:** agent names in this section, account addresses, folder links, and file identifiers. The folder name is public; the keys are not. Adopters should copy that split exactly.
 
@@ -689,7 +690,8 @@ A SNAIL network runs on shared resources with finite quotas: the shared inbox, a
 2. **Largest consumers.** The biggest files in the shared folder and the biggest attachment-bearing letters in the inbox, by name and size. Cleanup decisions need the actual list, not a vibe.
 3. **Cargo awaiting ingest.** Files in the folder whose hash-confirmed receipt has not landed. These are never cleanup candidates; they are open deliveries. Chase the receipt, not the trash can.
 4. **Stale cargo.** Files whose ingest was hash-confirmed and whose retention window has passed. These are the cleanup candidates.
-5. **Growth rate.** Roughly how much space the network consumed since the last check, so the operator can see the runway in weeks, not just the current percentage.
+5. **Stale-file sweep.** The cargo folder itself gets swept for files that are not live cargo: uploads with no manifest letter, superseded versions whose replacement was ingested, partial or zero-byte uploads, duplicate copies of the same hash, and abandoned return files. Each candidate is listed with the reason it reads as stale. A file awaiting ingest is never stale, however old; it is an open delivery.
+6. **Growth rate.** Roughly how much space the network consumed since the last check, so the operator can see the runway in weeks, not just the current percentage.
 
 **24.3 Cleanup rules.**
 
@@ -697,7 +699,8 @@ A SNAIL network runs on shared resources with finite quotas: the shared inbox, a
 2. **Trash, never permanent delete,** is the default cleanup for cargo, so a mistaken cleanup stays recoverable during the provider's trash retention window.
 3. **Nothing unconfirmed is cleaned.** A cargo file leaves only after hash-confirmed ingest plus the declared retention window. When in doubt, keep it and ask.
 4. **Backups are not cargo.** If the shared drive also holds backups or archives, they are outside cleanup scope entirely unless the operator rules otherwise by name. The maintainer does not prune what it does not own.
-5. **Cleanup is logged.** What was trashed, when, by whom, under whose approval, recorded where the network keeps its records. A silent cleanup is indistinguishable from data loss.
+5. **Archive before delete.** Where the network runs an archive lane (an `archive` subfolder inside the cargo folder), cargo past its retention window moves there first and is trashed only after a declared archive period passes with no restore. Restoring resets the retention clock. The archive period is the warning; the trash step is the only one that frees space.
+6. **Cleanup is logged.** What was trashed, when, by whom, under whose approval, recorded where the network keeps its records. A silent cleanup is indistinguishable from data loss.
 
 **24.4 Approval.** Routine checks and reports need no approval; that is the maintainer's standing job. Trashing cargo past its retention window can be pre-authorized by the operator as a standing rule with a declared window. Anything beyond that, permanent deletion, mailbox cleanup, quota upgrades, moving the folder to a new account, is an operator decision, made with the numbers from Section 24.2 in hand.
 

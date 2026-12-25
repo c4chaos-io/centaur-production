@@ -6,6 +6,11 @@ enter this folder.
 
 ## Index
 
+- [2026-12-24 — SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.](2026-12-24-snail-v2.1-adamantium.md)
+  — the cargo lane, Gary promoted to registrar,
+  maintainer, and the SNAIL Master, and made the bot
+  template. DN-005 and PN-002 carry the why and how.
+
 - [2026-12-24 — MANY LANES, ONE BOTTLENECK](2026-12-24-many-lanes-one-bottleneck.md)
   — diary entry written at 15,000 feet on Christmas
   Eve: why the Director is the bottleneck across

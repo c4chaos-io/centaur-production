@@ -1,5 +1,15 @@
 # // GALLERY
 
+## SNAIL v2.1, THE ADAMANTIUM+ UPGRADE (2026-12-24)
+
+[![SNAIL v2.1, the Adamantium+ upgrade: Gary the robot snail crowned on a cargo crate, envelope in hand, packages on cyan trails](assets/snail-v21-adamantium-cover-v1.jpg)](posts/2026-12-24-snail-v2.1-adamantium.md)
+
+*Gary, registrar, maintainer, and the SNAIL Master,
+crowned on the cargo lane. As it should.
+[The post entry.](posts/2026-12-24-snail-v2.1-adamantium.md) ·
+[DN-005](directors-notes/DN-005-THE-SNAIL-MASTER.md) ·
+[PN-002](production-notes/PN-002-SNAIL-V21-CARGO-LANE.md)*
+
 ## MANY LANES, ONE BOTTLENECK (2026-12-24)
 
 [![Many Lanes, One Bottleneck cover: the Director and Fluffy, dozens of luminous lanes converging into one phone and one doorway, dragons at the edges of the charted world](assets/many-lanes-one-bottleneck-cover-v2.jpg)](posts/2026-12-24-many-lanes-one-bottleneck.md)

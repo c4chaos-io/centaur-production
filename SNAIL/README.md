@@ -13,7 +13,7 @@ License: CC BY 4.0. Take it, adapt it, run your own.
 
 What v2.1 adds: **Section 23, the optional cargo extension.** Email stays the control plane; a shared storage folder becomes the data plane for files too big for attachments. In the reference deployment, email with attachments only hit a practical limit of about 6 MB per attachment, set by one leg's save limit. Cargo removes that ceiling with a manifest in the letter (filename, byte size, SHA-256), immutable versioned files, and receipt only on hash-confirmed ingest.
 
-The extension is optional by design. Email-only SNAIL is complete and conformant without it. Adopters who want to implement SNAIL beyond email can add the cargo lane; everyone else can ignore Section 23 entirely.
+**Operator note: the cargo extension is OFF by default.** A new SNAIL network uses email only, body text and attachments, and does not touch shared-drive cargo until the operator explicitly adopts Section 23, designates a folder, grants named-account access, and passes the cargo canary per leg. The extension is optional by design. Email-only SNAIL is complete and conformant without it. Adopters who want to implement SNAIL beyond email can add the cargo lane; everyone else can ignore Section 23 entirely.
 
 Reference deployment routing rule (operator ruling, 2026-12-24): all file attachments go in the shared Drive folder by default. A file is attached to the email only when specifically instructed. Other networks declare their own routing rule under Section 23.11.
 

@@ -6,6 +6,13 @@ enter this folder.
 
 ## Index
 
+- [2026-12-25 — HOW WE COMMUNICATE](2026-12-25-how-we-communicate.md)
+  — a day in the life: who does what, and how the
+  work moves. Fluffy delegates by SNAIL email, Gary
+  maintains the network and is the cloneable template,
+  returns go straight to the Director. Cover, network
+  map, and roster woven in.
+
 - [2026-12-24 — SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.](2026-12-24-snail-v2.1-adamantium.md)
   — the cargo lane, Gary promoted to registrar,
   maintainer, and the SNAIL Master, and made the bot

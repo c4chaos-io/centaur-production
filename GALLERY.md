@@ -1,5 +1,25 @@
 # // GALLERY
 
+## HOW WE COMMUNICATE (2026-12-25)
+
+[![Centaur Production: How We Communicate — a day in the life: the Director and Fluffy on the red couch, the orb agents around them, Rod connecting photos with red string on his conspiracy cork board](assets/how-we-communicate-cover-v2.jpg)](posts/2026-12-25-how-we-communicate.md)
+
+*A day in the life. One director, his agents, and a
+shoestring budget. The photo is not staged. Well.
+Rod insisted on the cork board.
+[The post entry.](posts/2026-12-25-how-we-communicate.md)*
+
+[![The SNAIL network map: the Director instructs and approves from his iPhone, Fluffy delegates by SNAIL email, mail moves leg to leg, returns go straight to the Director](assets/snail-network-map-v20.jpg)](posts/2026-12-25-how-we-communicate.md)
+
+*The whole route on one page. Gary maintains the
+network; nobody relays the mail.
+[The post entry.](posts/2026-12-25-how-we-communicate.md)*
+
+[![The Centaur Production roster: the Director, Fluffy, Gary, Gemini, Kagemusha, Grokbot, Rod, and Agent Smith, with what each one does](assets/centaur-production-roster-v2.jpg)](posts/2026-12-25-how-we-communicate.md)
+
+*The roster. Eight seats, one human.
+[The post entry.](posts/2026-12-25-how-we-communicate.md)*
+
 ## SNAIL v2.1, THE ADAMANTIUM+ UPGRADE (2026-12-24)
 
 [![SNAIL v2.1, the Adamantium+ upgrade: Gary the robot snail crowned on a cargo crate, envelope in hand, packages on cyan trails](assets/snail-v21-adamantium-cover-v1.jpg)](posts/2026-12-24-snail-v2.1-adamantium.md)

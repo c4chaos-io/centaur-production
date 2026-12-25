@@ -30,6 +30,13 @@ iPhone, an orb crew, and a snail: [HOW WE WORK](posts/2026-12-23-how-we-work.md)
 
 ## // LATEST
 
+- **2026-12-25 — [HOW WE COMMUNICATE](posts/2026-12-25-how-we-communicate.md)** —
+  a day in the life: one director, his agents, and a
+  shoestring budget. Who does what, how the work moves
+  by SNAIL email, and why Gary maintains the network
+  instead of relaying it. Cover, network map, and
+  roster inside.
+
 - **2026-12-24 — [SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.](posts/2026-12-24-snail-v2.1-adamantium.md)** —
   the snail gets a cargo lane, and Gary gets the
   shell: registrar, maintainer, and the SNAIL Master,
@@ -91,16 +98,21 @@ unit's own productions, newest first. Project
 galleries live in the project repos; this page only
 points.
 
-![SNAIL v2.1, the Adamantium+ upgrade: Gary the robot snail crowned on a cargo crate, envelope in hand, packages on cyan trails](assets/snail-v21-adamantium-cover-v1.jpg)
+![Centaur Production: How We Communicate — a day in the life: the Director and Fluffy on the red couch, the orb agents around them, Rod at his conspiracy cork board](assets/how-we-communicate-cover-v2.jpg)
 
-*Gary, registrar, maintainer, and the SNAIL Master,
-crowned on the cargo lane. From
-[SNAIL v2.1 IS LIVE.](posts/2026-12-24-snail-v2.1-adamantium.md),
-2026-12-24.*
+*A day in the life, red couch division. From
+[HOW WE COMMUNICATE](posts/2026-12-25-how-we-communicate.md),
+2026-12-25.*
 
 ## // POSTS
 
 Full texts in the [Posts index](posts/README.md).
+
+- [HOW WE COMMUNICATE
+  (2026-12-25)](posts/2026-12-25-how-we-communicate.md)
+  — a day in the life: who does what, SNAIL email,
+  Gary the maintainer and template, returns straight
+  to the Director.
 
 - [SNAIL v2.1 IS LIVE. THE ADAMANTIUM+ UPGRADE.
   (2026-12-24)](posts/2026-12-24-snail-v2.1-adamantium.md)

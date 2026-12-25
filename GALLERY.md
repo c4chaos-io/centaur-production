@@ -10,6 +10,13 @@ crowned on the cargo lane. As it should.
 [DN-005](directors-notes/DN-005-THE-SNAIL-MASTER.md) ·
 [PN-002](production-notes/PN-002-SNAIL-V21-CARGO-LANE.md)*
 
+[![SNAIL v2.1 features at a glance: email core always on, cargo lane optional, maintenance recommended, Gary the SNAIL Master](assets/snail-v21-features-at-a-glance-v2.jpg)](posts/2026-12-24-snail-v2.1-adamantium.md)
+
+*The whole upgrade on one page. Email-only SNAIL is
+complete and conformant; cargo and maintenance are
+the operator's call.
+[The post entry.](posts/2026-12-24-snail-v2.1-adamantium.md)*
+
 ## MANY LANES, ONE BOTTLENECK (2026-12-24)
 
 [![Many Lanes, One Bottleneck cover: the Director and Fluffy, dozens of luminous lanes converging into one phone and one doorway, dragons at the edges of the charted world](assets/many-lanes-one-bottleneck-cover-v2.jpg)](posts/2026-12-24-many-lanes-one-bottleneck.md)

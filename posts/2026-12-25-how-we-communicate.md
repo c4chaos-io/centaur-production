@@ -39,6 +39,10 @@ The models are rented. The eye is owned. The stakes are all human.
 
 ~C4Chaos / Fluffy (A Centaur Production)
 
+## // X POST
+
+Shipped Sat 2026-12-26: https://x.com/c4chaos/status/2136635198666416532 (cover, map, and roster attached; HOW WE WORK riding as payload). Self-reply with this repo post and the Gary template: https://x.com/c4chaos/status/2136635583820644524
+
 ---
 
 [Posts index](README.md) · [Gallery](../GALLERY.md) · [Repo home](../README.md)

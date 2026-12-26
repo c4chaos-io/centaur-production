@@ -34,6 +34,7 @@ did.
 | Fact-Checker | `fact-checker/fact-checker-skill.md` | v0.1 | `FC:` | Fact-checks a link, post, article, video, or pasted text: extracts the load-bearing claims, grades each one (confirmed / contested / unverified / spin), tags the evidence depth behind every grade, links sources, names the framing and who benefits, and states plainly what could not be verified. |
 | SCAN | `scan/scan-skill.md` | v0.1.1 | `SCAN:` | Intake for a link, post, article, video, or pasted text: Summarize, Check, Analyze, syNthesize. A snapshot check (not a full fact-check), synthesis against the operator's own projects and positions, a labeled take, and exactly one disposition: Spike, Log only, Watch, Seed, Draft, or Escalate. |
 | Conspiracy Radar | `conspiracy-radar/conspiracy-radar-skill.md` | v0.1.1 | `CR:` | Grades a claim's narrative pedigree, never its truth: family tag, a 1 to 5 conspiracy-load rating anchored in hidden machinery versus checkable evidence, a DOCUMENTED check that tags only the specific claimed episode, and guardrails against dismissal by rating. |
+| Citation Audit | `citation-audit/citation-audit-skill.md` | v0.1.1 | `CA:` | Mechanical citation verification for a draft or manuscript: extracts empirical claims, fetches primary sources, quote-compares, and files a verdict ledger (CONFIRMED / CONTESTED / UNVERIFIED / SPIN / UNSOURCED). The auditor never rewrites and never grades the thesis. |
 
 Each skill folder also carries a worked-examples annex and a
 calibration exam: blind items with known answers, so an

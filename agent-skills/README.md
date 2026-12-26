@@ -32,6 +32,7 @@ did.
 | Skill | File | Version | Invocation | What it does |
 |-------|------|---------|------------|--------------|
 | Fact-Checker | `fact-checker/fact-checker-skill.md` | v0.1 | `FC:` | Fact-checks a link, post, article, video, or pasted text: extracts the load-bearing claims, grades each one (confirmed / contested / unverified / spin), tags the evidence depth behind every grade, links sources, names the framing and who benefits, and states plainly what could not be verified. |
+| SCAN | `scan/scan-skill.md` | v0.1.1 | `SCAN:` | Intake for a link, post, article, video, or pasted text: Summarize, Check, Analyze, syNthesize. A snapshot check (not a full fact-check), synthesis against the operator's own projects and positions, a labeled take, and exactly one disposition: Spike, Log only, Watch, Seed, Draft, or Escalate. |
 
 Each skill folder also carries a worked-examples annex and a
 calibration exam: blind items with known answers, so an
